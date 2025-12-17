@@ -1,0 +1,88 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Teclado Mecánico RGB",
+      "price": "59.99",
+      "units": 100
+    },
+    {
+      "id": 2,
+      "name": "Ratón Inalámbrico",
+      "price": 24.5,
+      "units": 12
+    },
+    {
+      "id": 3,
+      "name": "Monitor 24'' Full HD",
+      "price": 129.9,
+      "units": 3
+    },
+    {
+      "id": 4,
+      "name": "SSD 1TB NVMe",
+      "price": 89,
+      "units": 7
+    },
+    {
+      "id": 5,
+      "name": "Memoria RAM 16GB DDR4",
+      "price": 45.75,
+      "units": 10
+    },
+    {
+      "id": 6,
+      "name": "Placa Base ATX",
+      "price": 119.3,
+      "units": 2
+    },
+    {
+      "id": 7,
+      "name": "Procesador AMD Ryzen 5 5600X",
+      "price": 199.99,
+      "units": 4
+    },
+    {
+      "id": 8,
+      "name": "Tarjeta Gráfica RTX 3060",
+      "price": 349,
+      "units": 1
+    },
+    {
+      "id": 9,
+      "name": "Caja PC con Ventiladores",
+      "price": 59,
+      "units": 6
+    },
+    {
+      "id": 10,
+      "name": "Fuente de Alimentación 650W 80+ Bronze",
+      "price": 54.9,
+      "units": 5
+    },
+    {
+      "name": "eeeee",
+      "price": "3",
+      "units": 3,
+      "id": 11
+    },
+    {
+      "name": "wwwwww",
+      "price": "3",
+      "units": 3,
+      "id": 12
+    },
+    {
+      "name": "wwwwww",
+      "price": "3",
+      "units": 3,
+      "id": 13
+    },
+    {
+      "name": "wwwwww",
+      "price": "3",
+      "units": 3,
+      "id": 14
+    }
+  ]
+}
